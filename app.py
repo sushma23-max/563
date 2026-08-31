@@ -116,3 +116,15 @@ def delete_student(student_id: int):
         "student_id": student_id
     }
 
+
+@app.get("/name")
+def get_name():
+    return {"name": "Sushma"}
+
+
+@app.get("/weather")
+def get_weather():
+    return {
+        "weather": "Sunny",
+        "temperature": "30°C"
+    }
